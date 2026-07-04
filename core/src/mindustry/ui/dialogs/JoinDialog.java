@@ -59,6 +59,7 @@ public class JoinDialog extends BaseDialog{
             up = Styles.black5;
         }};
 
+        defaultServers.add(new ServerGroup("Sun Mindustry", new String[]{"mindustry.sunmmyapi.xyz:6567"}, true));
         loadServers();
 
         //mobile players don't get information >:(
